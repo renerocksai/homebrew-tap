@@ -1,4 +1,4 @@
-# Generated from verified published v0.2.20 assets by scripts/homebrew_formula.py.
+# Generated from verified published v0.2.21 assets by scripts/homebrew_formula.py.
 # Regenerate for the next release; do not edit checksum entries by hand.
 require "json"
 require "shellwords"
@@ -6,26 +6,26 @@ require "shellwords"
 class Omagma < Formula
   desc "Account-separated Gmail terminal client and agent CLI"
   homepage "https://technologylab-ai.github.io/omagma/"
-  version "0.2.20"
+  version "0.2.21"
   license "MIT"
 
   on_macos do
     depends_on macos: :ventura
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/technologylab-ai/omagma/releases/download/v0.2.20/omagma-0.2.20-macos-arm64.tar.gz"
-      sha256 "1093aaa2355faad27c0d4f1140f1327a8bbeee6bafc5cd064f2740d13ec5bf3f"
+      url "https://github.com/technologylab-ai/omagma/releases/download/v0.2.21/omagma-0.2.21-macos-arm64.tar.gz"
+      sha256 "08c9abe77d798bdd62d3eb28036a142e819e7eac2e19780dd01ead5128a732a2"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/technologylab-ai/omagma/releases/download/v0.2.20/omagma-0.2.20-linux-arm64.tar.gz"
-      sha256 "a7e9b47f156894765a7b059737f30f2928b73bebc5b97a7a49df9ab92af098cf"
+      url "https://github.com/technologylab-ai/omagma/releases/download/v0.2.21/omagma-0.2.21-linux-arm64.tar.gz"
+      sha256 "6af7d5fdc676f58138b88d4e1b5622f2f3baeaa746d6ff2c77701650ded40cb0"
     end
     on_intel do
-      url "https://github.com/technologylab-ai/omagma/releases/download/v0.2.20/omagma-0.2.20-linux-x86_64.tar.gz"
-      sha256 "7d6bfe4c5081065077c1dba51e1b6dd88f57f9a18c79682c4c2b0f5d63908820"
+      url "https://github.com/technologylab-ai/omagma/releases/download/v0.2.21/omagma-0.2.21-linux-x86_64.tar.gz"
+      sha256 "1ef7d0c104c0b27fa01401df292fdbbe2875a5f068c5d3968a6e7ea20f754802"
     end
   end
 
